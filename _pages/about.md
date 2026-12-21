@@ -27,8 +27,9 @@ My research interests also include: experimentally finding new phenomena in deep
 
 News
 ======
-* 2026: Two papers accepted to NeurIPS 2026.
 * 2026: Serving as an Area Chair for ICLR 2027.
+* 2026/09: Two papers accepted to NeurIPS 2026.
+* 2026/08: One paper accepted to ECCV workshop LIMIT, with Preeti Mukherjee and [Shayok Bagchi](https://www.shayokbagchi.dev/) (a highschooler).
 * 2025/12: Attending NeurIPS at San Diego!
 * 2025/11: One paper accepted by Applied and Computational Harmonic Analysis (ACHA)!
 * 2025/09: One paper accepted by NeurIPS 2025!
